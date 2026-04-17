@@ -1,0 +1,59 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display:flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(126, 158, 226);
+    
+}
+
+h2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(157, 178, 224);
+    border-radius: 10px;
+    width: 30vw;
+}
+
+h3{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(157, 178, 224);
+    border-radius: 10px;
+     width: 10vw;
+   
+}
+
+input{
+    border-style:none;
+      border-radius: 10px;
+}
+
+
+button{
+    border-radius: 10px;
+    border-style:initial;
+    background-color: blanchedalmond;
+    font-style: oblique;
+}
+
+#caixa31{
+    display: flex;
+    justify-items: flex-start;
+     width: 12vw;
+}
+
+#caixa32{
+    display: flex;
+    justify-items: flex-end;
+     width: 3.5vw;
+}
+
+p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(157,178,224);
+    width:30vw;
+}
